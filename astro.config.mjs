@@ -4,7 +4,7 @@ export default defineConfig({
   site: "https://kunstnere-tech-blog.3213209647.workers.dev",
   markdown: {
     shikiConfig: {
-      theme: "github-light",
+      theme: "github-dark",
       wrap: true
     }
   }
