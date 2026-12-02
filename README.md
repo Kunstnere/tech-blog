@@ -1,6 +1,6 @@
 # 常灏的技术笔记
 
-这是一个使用 Astro 搭建的静态技术博客。文章保存在 Markdown 文件中，网站通过 Cloudflare Workers 发布，源代码保存在 GitHub。
+这是一个使用 Astro 搭建的静态技术博客。文章保存在 Markdown 文件中，网站通过 Cloudflare Workers 发布，源代码同步保存在 GitHub 和 Gitee。
 
 ## 一、认识项目
 
@@ -29,12 +29,15 @@ npm --version
 
 ### 2. 安装项目依赖
 
-打开 PowerShell，进入博客目录：
+打开 PowerShell，克隆公开仓库并进入项目目录：
 
 ```powershell
-cd "E:\常灏\博客\kunstnere-tech-blog"
+git clone https://gitee.com/Coder_Chang/kunstnere-tech-blog.git
+cd kunstnere-tech-blog
 npm install
 ```
+
+已经有本地项目时，只需在本项目目录中执行 `npm install`。
 
 只需要在第一次使用或依赖发生变化时执行。
 
@@ -152,10 +155,9 @@ git push
 
 ### 第 3 步：把本地代码推送到 GitHub
 
-打开 PowerShell，在博客目录执行：
+先在 GitHub 上创建一个空仓库，然后在本项目目录中执行：
 
 ```powershell
-cd "E:\常灏\博客\kunstnere-tech-blog"
 git init
 git add .
 git commit -m "initial: create personal blog"
@@ -225,10 +227,9 @@ site: "https://你的域名",
 
 ## 六、日常写作流程
 
-以后只需要记住四步：
+以后打开 PowerShell，进入本项目目录，执行：
 
 ```powershell
-cd "E:\常灏\博客\kunstnere-tech-blog"
 npm run dev
 ```
 

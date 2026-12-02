@@ -105,10 +105,10 @@ frontmatter 后面的内容才是文章正文。Markdown 文件本身只负责�
 
 文章写好后，不需要马上发布到公网。第一步是在本地检查内容和排版。
 
-在 PowerShell 中进入项目目录：
+在 PowerShell 中进入项目目录。下面的路径需要替换成你自己保存项目的位置：
 
 ```powershell
-cd "E:\常灏\博客\kunstnere-tech-blog"
+cd "你的博客项目目录"
 ```
 
 如果这是第一次运行，先安装依赖：
